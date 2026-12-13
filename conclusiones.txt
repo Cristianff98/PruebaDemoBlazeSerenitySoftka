@@ -21,6 +21,3 @@ validarla y generar el reporte de Serenity, se debe ejecutar:
 
     .\mvnw.cmd clean verify
 
-El alcance cubre el camino exitoso de compra. No evalúa pagos reales,
-rechazos de tarjeta, errores de validación del formulario ni otros casos
-negativos. Los datos del escenario son únicamente datos de prueba.
