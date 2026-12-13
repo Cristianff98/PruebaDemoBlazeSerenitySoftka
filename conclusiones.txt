@@ -1,0 +1,26 @@
+Conclusiones
+
+La prueba automatiza el flujo principal solicitado en Demoblaze: agrega un
+Samsung Galaxy S6 y un Nokia Lumia 1520, comprueba que ambos aparezcan en el
+carrito, completa el formulario y valida el mensaje “Thank you for your
+purchase!”.
+
+El escenario está escrito en español con Cucumber y la interacción del
+navegador se organiza con Serenity Screenplay. Las esperas se hacen sobre
+elementos y respuestas concretas del sitio. Esto evita depender de pausas
+fijas y permite que la prueba continúe cuando la página está lista.
+
+Durante las ejecuciones se observó que la carga de productos y del carrito
+puede tardar más que el llenado del formulario. Ese tiempo varía porque la
+prueba depende de Demoblaze y de sus respuestas; no representa por sí solo
+un problema en el formulario ni se puede controlar desde este proyecto.
+
+El último resultado local disponible registra una prueba ejecutada, sin
+fallos ni errores. El tiempo puede variar entre ejecuciones. Para volver a
+validarla y generar el reporte de Serenity, se debe ejecutar:
+
+    .\mvnw.cmd clean verify
+
+El alcance cubre el camino exitoso de compra. No evalúa pagos reales,
+rechazos de tarjeta, errores de validación del formulario ni otros casos
+negativos. Los datos del escenario son únicamente datos de prueba.

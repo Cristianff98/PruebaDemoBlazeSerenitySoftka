@@ -1,0 +1,8 @@
+com\pruebatecnica\demoblaze\runners\CompraTest.class
+com\pruebatecnica\demoblaze\ui\CartPage.class
+com\pruebatecnica\demoblaze\ui\HomePage.class
+com\pruebatecnica\demoblaze\tasks\CompletarCompra.class
+com\pruebatecnica\demoblaze\ui\ProductPage.class
+com\pruebatecnica\demoblaze\stepdefinitions\CompraStepDefinitions.class
+com\pruebatecnica\demoblaze\questions\MensajeCompraExitosa.class
+com\pruebatecnica\demoblaze\tasks\AgregarProducto.class
